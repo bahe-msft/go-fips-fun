@@ -71,9 +71,8 @@ func main() {
 		MinVersion:   parseTLSVersion(*minTLS, true),
 		MaxVersion:   parseTLSVersion(*maxTLS, false),
 		// ALPN for HTTP/1.1 (works with curl -k https://localhost:8443/)
-		// NextProtos: []string{"http/1.1"},
+		NextProtos: []string{"http/1.1"},
 	}
-	fmt.Printf("%x %x\n", tc.MinVersion, tc.MaxVersion)
 
 	// --- HTTP server ---
 	mux := http.NewServeMux()
