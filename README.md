@@ -1,6 +1,6 @@
-# FIPS 140
+# Go FIPS Fun
 
-This repo contains a few small Go programs to demonstrate the FIPS 140 behavior in Go 1.25.
+This repo contains a few small Go programs to demonstrate the FIPS 140 behaviors.
 
 ## EMS Enforcement
 
